@@ -1,0 +1,34 @@
+com.hotelcrisis.app-core-1.12.0-0 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\07ccd10c6ed6792b2a3202047fb65150\transformed\core-1.12.0\res
+com.hotelcrisis.app-cardview-1.0.0-1 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\1adb163e75373fe326e460bd1b0e65a4\transformed\cardview-1.0.0\res
+com.hotelcrisis.app-jetified-appcompat-resources-1.6.1-2 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\1f110097953d57d6ba22114e5a69bbe8\transformed\jetified-appcompat-resources-1.6.1\res
+com.hotelcrisis.app-lifecycle-livedata-core-2.6.1-3 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\32998cb536e97106be0fc8307248e7f9\transformed\lifecycle-livedata-core-2.6.1\res
+com.hotelcrisis.app-drawerlayout-1.1.1-4 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\38c50cd8fdde4b4bac4c559f244d302e\transformed\drawerlayout-1.1.1\res
+com.hotelcrisis.app-jetified-startup-runtime-1.1.1-5 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\3969566006e5d070002790ac032beed6\transformed\jetified-startup-runtime-1.1.1\res
+com.hotelcrisis.app-fragment-1.3.6-6 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\3f3b45e8512ab39fca2d739a05982f24\transformed\fragment-1.3.6\res
+com.hotelcrisis.app-jetified-lifecycle-process-2.6.1-7 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\3feacd52ec9abd7e87fac2043b65d781\transformed\jetified-lifecycle-process-2.6.1\res
+com.hotelcrisis.app-transition-1.2.0-8 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\4221eea63fb3a63d24236cd1c1cebc4a\transformed\transition-1.2.0\res
+com.hotelcrisis.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-9 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\5449bd7103c8503f4dcdc581ec8e2517\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.hotelcrisis.app-material-1.11.0-10 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\592533ed8e554383437ec149cd388f24\transformed\material-1.11.0\res
+com.hotelcrisis.app-lifecycle-livedata-2.6.1-11 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\5c71a9d980815fd1c405ea0a8dcdf616\transformed\lifecycle-livedata-2.6.1\res
+com.hotelcrisis.app-jetified-emoji2-views-helper-1.2.0-12 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\67227615d7ff2b8d38bac4e31be5768b\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.hotelcrisis.app-jetified-core-ktx-1.12.0-13 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\672fc67d2ad7aea45d35e25dd9e66a31\transformed\jetified-core-ktx-1.12.0\res
+com.hotelcrisis.app-jetified-profileinstaller-1.3.0-14 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\6a8893e2cdd95bfb2bf534d3b48c1889\transformed\jetified-profileinstaller-1.3.0\res
+com.hotelcrisis.app-coordinatorlayout-1.1.0-15 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\b5c4fe2fe1913256d2d72cdffe169d53\transformed\coordinatorlayout-1.1.0\res
+com.hotelcrisis.app-core-runtime-2.2.0-16 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\c31627b64c94be45d1fc0a917927e86f\transformed\core-runtime-2.2.0\res
+com.hotelcrisis.app-jetified-viewpager2-1.0.0-17 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\d1fefd49ca31e02787bdf0f2851142c3\transformed\jetified-viewpager2-1.0.0\res
+com.hotelcrisis.app-jetified-savedstate-1.2.1-18 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\d25afde9bb4b3d63c27bebbd63c78ce7\transformed\jetified-savedstate-1.2.1\res
+com.hotelcrisis.app-lifecycle-viewmodel-2.6.1-19 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\d432d77b64ac65bd227ae266769d101c\transformed\lifecycle-viewmodel-2.6.1\res
+com.hotelcrisis.app-jetified-annotation-experimental-1.3.0-20 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\da51cd1f91a91bbe98bf0fc158876610\transformed\jetified-annotation-experimental-1.3.0\res
+com.hotelcrisis.app-constraintlayout-2.1.4-21 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\e92112b9e1732c8ec124986b82a69f3b\transformed\constraintlayout-2.1.4\res
+com.hotelcrisis.app-appcompat-1.6.1-22 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\eaac315efa236d0e3aba7597f0ca07c4\transformed\appcompat-1.6.1\res
+com.hotelcrisis.app-recyclerview-1.1.0-23 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\ee58d97c06c32368dd4206c0e9cf30fc\transformed\recyclerview-1.1.0\res
+com.hotelcrisis.app-lifecycle-runtime-2.6.1-24 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\ef937f56cb1bdb782cd6443935fa7d61\transformed\lifecycle-runtime-2.6.1\res
+com.hotelcrisis.app-jetified-emoji2-1.2.0-25 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\f0ea953b0912d7709f2902038edd8d72\transformed\jetified-emoji2-1.2.0\res
+com.hotelcrisis.app-jetified-activity-1.8.0-26 C:\Users\ykn97\.gradle\caches\9.0.0\transforms\fc441c8162537822d3ddd63ab6f332e3\transformed\jetified-activity-1.8.0\res
+com.hotelcrisis.app-pngs-27 D:\New folder\android-app\app\build\generated\res\pngs\debug
+com.hotelcrisis.app-resValues-28 D:\New folder\android-app\app\build\generated\res\resValues\debug
+com.hotelcrisis.app-packageDebugResources-29 D:\New folder\android-app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.hotelcrisis.app-packageDebugResources-30 D:\New folder\android-app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.hotelcrisis.app-debug-31 D:\New folder\android-app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.hotelcrisis.app-debug-32 D:\New folder\android-app\app\src\debug\res
+com.hotelcrisis.app-main-33 D:\New folder\android-app\app\src\main\res

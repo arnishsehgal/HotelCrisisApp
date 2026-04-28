@@ -11,8 +11,10 @@ class NetworkManager(private val onAlertReceived: (String) -> Unit) {
     private var socket: Socket? = null
     private val TAG = "NetworkManager"
     
-    // Replace with your actual local IP address when testing on a real device
-    private val BACKEND_URL = "http://10.0.2.2:3000" // 10.0.2.2 is local loopback for Android Emulator
+    private val BACKEND_URL = "http://10.118.194.68:3000" // Updated to physical machine IP
+    
+    // Offline queueing system for mesh packets
+    private val offlineQueue = mutableListOf<JSONObject>()
 
     fun connect() {
         try {
@@ -20,6 +22,7 @@ class NetworkManager(private val onAlertReceived: (String) -> Unit) {
             
             socket?.on(Socket.EVENT_CONNECT) {
                 Log.d(TAG, "Connected to backend server")
+                flushOfflineQueue()
             }
 
             socket?.on("emergency_alert") { args ->
@@ -47,17 +50,31 @@ class NetworkManager(private val onAlertReceived: (String) -> Unit) {
     }
 
     fun sendSos(deviceId: String, type: String = "GUEST_SOS", location: String = "Room 404", timestamp: String = System.currentTimeMillis().toString()) {
+        val sosData = JSONObject().apply {
+            put("deviceId", deviceId)
+            put("type", type)
+            put("location", location)
+            put("timestamp", timestamp)
+        }
+        
         if (socket?.connected() == true) {
-            val sosData = JSONObject().apply {
-                put("deviceId", deviceId)
-                put("type", type)
-                put("location", location)
-                put("timestamp", timestamp)
-            }
             socket?.emit("trigger_sos", sosData)
             Log.d(TAG, "Sent SOS to backend: $type at $location")
         } else {
-            Log.w(TAG, "Cannot send SOS to backend: not connected")
+            Log.w(TAG, "Not connected. Queuing SOS to send later.")
+            offlineQueue.add(sosData)
+        }
+    }
+
+    private fun flushOfflineQueue() {
+        if (offlineQueue.isNotEmpty() && socket?.connected() == true) {
+            Log.d(TAG, "Flushing offline queue (${offlineQueue.size} items)")
+            val iterator = offlineQueue.iterator()
+            while (iterator.hasNext()) {
+                val sosData = iterator.next()
+                socket?.emit("trigger_sos", sosData)
+                iterator.remove()
+            }
         }
     }
 

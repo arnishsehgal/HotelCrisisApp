@@ -1,0 +1,70 @@
+.map-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mapbox-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.token-warning {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  padding: 8px 16px;
+  background: rgba(210, 153, 34, 0.9) !important;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.custom-marker {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+
+.custom-marker.fire {
+  background-color: var(--danger-color);
+  box-shadow: 0 0 15px var(--danger-color);
+}
+
+.custom-marker.medical {
+  background-color: var(--warning-color);
+  box-shadow: 0 0 15px var(--warning-color);
+}
+
+.custom-marker.general {
+  background-color: var(--accent-color);
+  box-shadow: 0 0 15px var(--accent-color);
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Mapbox specific overrides for dark theme */
+.mapboxgl-popup-content {
+  background: var(--panel-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+}
+
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip {
+  border-top-color: var(--border-color);
+}

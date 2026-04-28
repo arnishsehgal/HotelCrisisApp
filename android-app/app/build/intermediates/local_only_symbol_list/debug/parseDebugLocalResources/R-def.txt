@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+id btnFire
+id btnMedical
+id btnSecurity
+id tvAlerts
+id tvStatus
+layout activity_main

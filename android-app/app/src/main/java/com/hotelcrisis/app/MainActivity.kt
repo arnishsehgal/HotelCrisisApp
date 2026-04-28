@@ -13,7 +13,9 @@ import androidx.core.content.ContextCompat
 
 class MainActivity : AppCompatActivity() {
 
-    private lateinit var btnSos: Button
+    private lateinit var btnMedical: Button
+    private lateinit var btnFire: Button
+    private lateinit var btnSecurity: Button
     private lateinit var tvStatus: TextView
     private lateinit var tvAlerts: TextView
 
@@ -27,7 +29,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        btnSos = findViewById(R.id.btnSos)
+        btnMedical = findViewById(R.id.btnMedical)
+        btnFire = findViewById(R.id.btnFire)
+        btnSecurity = findViewById(R.id.btnSecurity)
         tvStatus = findViewById(R.id.tvStatus)
         tvAlerts = findViewById(R.id.tvAlerts)
 
@@ -49,26 +53,26 @@ class MainActivity : AppCompatActivity() {
 
         networkManager.connect()
 
-        btnSos.setOnClickListener {
-            triggerSos()
-        }
+        btnMedical.setOnClickListener { triggerSos("MEDICAL") }
+        btnFire.setOnClickListener { triggerSos("FIRE") }
+        btnSecurity.setOnClickListener { triggerSos("SECURITY") }
 
         checkAndRequestPermissions()
     }
 
-    private fun triggerSos() {
-        tvStatus.text = "Status: SOS SENT"
+    private fun triggerSos(type: String) {
+        tvStatus.text = "Status: $type ALERT SENT"
         tvStatus.setTextColor(android.graphics.Color.RED)
         
         val currentLocation = "Room 404" // Mock location, to be replaced with BLE beacon indoor pos
         
         // 1. Send via Internet to Backend
-        networkManager.sendSos(deviceId, "DIRECT_SOS", currentLocation)
+        networkManager.sendSos(deviceId, type, currentLocation)
         
         // 2. Broadcast via BLE Mesh (Gossip)
-        bleManager.startAdvertisingSos(deviceId, currentLocation)
+        bleManager.startAdvertisingSos(deviceId, currentLocation) // Note: Need to update payload for type
         
-        updateAlerts("You triggered an SOS.")
+        updateAlerts("You triggered a $type SOS.")
     }
 
     private fun updateAlerts(message: String) {

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\ykn97\\.gradle\\daemon\\9.0.0\\com.hotelcrisis.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ykn97\\.gradle\\daemon\\9.0.0\\com.hotelcrisis.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.hotelcrisis.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.hotelcrisis.app-main-33:/layout/activity_main.xml"
+    }
+]

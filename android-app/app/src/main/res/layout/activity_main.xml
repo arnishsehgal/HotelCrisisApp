@@ -15,15 +15,45 @@
         android:textColor="#333333"
         android:layout_marginBottom="48dp" />
 
-    <Button
-        android:id="@+id/btnSos"
-        android:layout_width="200dp"
-        android:layout_height="200dp"
-        android:text="SOS"
-        android:textSize="48sp"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#FF0000"
-        android:layout_marginBottom="32dp" />
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignBounds"
+        android:layout_marginBottom="32dp">
+
+        <Button
+            android:id="@+id/btnMedical"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="MEDICAL"
+            android:textSize="20sp"
+            android:backgroundTint="#D29922" />
+
+        <Button
+            android:id="@+id/btnFire"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="FIRE"
+            android:textSize="20sp"
+            android:backgroundTint="#F85149" />
+
+        <Button
+            android:id="@+id/btnSecurity"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_columnSpan="2"
+            android:layout_margin="8dp"
+            android:text="SECURITY / SHOOTER"
+            android:textSize="20sp"
+            android:backgroundTint="#8B0000" />
+    </GridLayout>
 
     <TextView
         android:id="@+id/tvAlerts"
